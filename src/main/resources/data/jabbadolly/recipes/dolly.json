@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [ { "type": "forge:not", "value": { "type": "forge:mod_loaded", "modid": "gtceu" } } ],
+  "category": "equipment",
+  "pattern": [
+    "  X",
+    " PX",
+    "XXX"
+  ],
+  "key": {
+    "X": { "tag": "forge:ingots/iron" },
+    "P": { "tag": "minecraft:planks" }
+  },
+  "result": { "item": "jabbadolly:dolly" }
+}

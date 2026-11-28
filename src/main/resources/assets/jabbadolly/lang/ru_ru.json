@@ -1,0 +1,25 @@
+{
+  "item.jabbadolly.dolly": "Тележка",
+  "item.jabbadolly.dolly.full": "Тележка (загружена)",
+  "item.jabbadolly.diamond_dolly": "Алмазная тележка",
+  "item.jabbadolly.diamond_dolly.full": "Алмазная тележка (загружена)",
+  "item.jabbadolly.folded_dolly": "Сложенная тележка",
+
+  "tooltip.jabbadolly.usage": "ПКМ по сундуку, бочке, ящику или бочке GT, чтобы поднять его вместе с содержимым.",
+  "tooltip.jabbadolly.contains": "Везёт: %s",
+  "tooltip.jabbadolly.place_hint": "ПКМ по блоку, чтобы поставить.",
+  "tooltip.jabbadolly.spawner": "Может перевозить спавнеры мобов, если это разрешено на сервере.",
+  "tooltip.jabbadolly.folding_hint.1": "Shift + ПКМ в воздух, чтобы сложить.",
+  "tooltip.jabbadolly.folding_hint.2": "Сложенные тележки складываются в стопку.",
+  "tooltip.jabbadolly.folded_hint": "ПКМ, чтобы разложить.",
+
+  "message.jabbadolly.denied": "Этот блок нельзя перевезти тележкой.",
+  "message.jabbadolly.spawner": "Спавнеры может перевозить только алмазная тележка.",
+  "message.jabbadolly.spawner_disabled": "Перевозка спавнеров на этом сервере отключена.",
+  "message.jabbadolly.protected": "Здесь вам это делать нельзя.",
+  "message.jabbadolly.in_use": "Кто-то рядом открыл контейнер. Попробуйте чуть позже.",
+  "message.jabbadolly.double_chest": "Этот двойной сундук нельзя разделить тележкой. Сначала разъедините его.",
+  "message.jabbadolly.too_complex": "В контейнере слишком много данных, его нельзя перевезти.",
+  "message.jabbadolly.cannot_place": "Сюда поставить нельзя.",
+  "message.jabbadolly.unknown_block": "Перевозимый блок нельзя поставить (он больше не существует или не загрузился)."
+}

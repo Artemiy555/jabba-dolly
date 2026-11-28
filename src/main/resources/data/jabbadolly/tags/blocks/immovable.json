@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:end_portal",
+    "minecraft:end_gateway",
+    "minecraft:command_block",
+    "minecraft:chain_command_block",
+    "minecraft:repeating_command_block",
+    "minecraft:structure_block",
+    "minecraft:jigsaw",
+    { "id": "#lootr:containers", "required": false }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "item.jabbadolly.dolly": "Dolly",
+  "item.jabbadolly.dolly.full": "Dolly (Loaded)",
+  "item.jabbadolly.diamond_dolly": "Diamond Dolly",
+  "item.jabbadolly.diamond_dolly.full": "Diamond Dolly (Loaded)",
+  "item.jabbadolly.folded_dolly": "Folded Dolly",
+
+  "tooltip.jabbadolly.usage": "Right-click a chest, barrel, crate or drum to pick it up with its contents.",
+  "tooltip.jabbadolly.contains": "Carrying: %s",
+  "tooltip.jabbadolly.place_hint": "Right-click a block to put it down.",
+  "tooltip.jabbadolly.spawner": "Can also move mob spawners, if the server allows it.",
+  "tooltip.jabbadolly.folding_hint.1": "Sneak + right-click in the air to fold it.",
+  "tooltip.jabbadolly.folding_hint.2": "Folded dollies stack.",
+  "tooltip.jabbadolly.folded_hint": "Right-click to unfold.",
+
+  "message.jabbadolly.denied": "This block can't be moved with a dolly.",
+  "message.jabbadolly.spawner": "Only a Diamond Dolly can move spawners.",
+  "message.jabbadolly.spawner_disabled": "Moving spawners is disabled on this server.",
+  "message.jabbadolly.protected": "You are not allowed to do that here.",
+  "message.jabbadolly.in_use": "Someone nearby has a container open. Try again in a moment.",
+  "message.jabbadolly.double_chest": "This double chest can't be split by a dolly. Separate it first.",
+  "message.jabbadolly.too_complex": "This container holds too much data to be moved.",
+  "message.jabbadolly.cannot_place": "Can't put it down here.",
+  "message.jabbadolly.unknown_block": "The carried block can't be placed (it no longer exists or failed to load)."
+}

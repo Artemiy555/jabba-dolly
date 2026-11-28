@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [ { "type": "jabbadolly:diamond_dolly_enabled" }, { "type": "forge:mod_loaded", "modid": "gtceu" } ],
+  "category": "equipment",
+  "pattern": [
+    " P ",
+    "XXX"
+  ],
+  "key": {
+    "P": { "type": "forge:nbt", "item": "jabbadolly:dolly" },
+    "X": { "tag": "forge:plates/nether_star" }
+  },
+  "result": { "item": "jabbadolly:diamond_dolly" }
+}

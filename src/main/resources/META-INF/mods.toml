@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+# This port is an adaptation of JABBA (Just Another Better Barrel Attempt), which is licensed
+# under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0).
+# The port is therefore distributed under the same license (see LICENSE.txt in the jar). Non-commercial use only.
+license="${mod_license}"
+issueTrackerURL="https://github.com/Artemiy555/jabba-dolly/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="https://github.com/Artemiy555/jabba-dolly"
+credits='''Original mod: JABBA (Just Another Better Barrel Attempt) by ProfMobius, with the JABBA Team (RazzleberryFox, taelnia) - https://www.curseforge.com/minecraft/mc-mods/jabba
+1.7.10 fork used as the reference for this port: GTNewHorizons/Jabba by the GT: New Horizons team - https://github.com/GTNewHorizons/Jabba
+Dolly textures are taken unchanged from GTNewHorizons/Jabba (assets/jabba/textures/items/dolly_*.png).
+Licensed under CC BY-NC-SA 4.0. Changes: dolly ported to Forge 1.20.1, class-based lists replaced by block-id/tag config, extra anti-dupe and protection checks. Not endorsed by the original authors.'''
+authors="${mod_authors}"
+description='''${mod_description}'''
+
+[[dependencies.${mod_id}]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"

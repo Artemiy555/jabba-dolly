@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": { "layer0": "jabbadolly:item/dolly_diamond_empty" },
+  "overrides": [
+    { "predicate": { "jabbadolly:filled": 1 }, "model": "jabbadolly:item/diamond_dolly_filled" }
+  ]
+}

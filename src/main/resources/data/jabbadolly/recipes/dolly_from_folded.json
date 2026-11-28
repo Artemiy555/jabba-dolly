@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [ { "item": "jabbadolly:folded_dolly" } ],
+  "result": { "item": "jabbadolly:dolly" }
+}
